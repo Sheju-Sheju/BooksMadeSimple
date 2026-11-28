@@ -1,0 +1,6 @@
+{
+  "name": "BooksmadeSimple",
+  "description": "Knowledge made simple. Grow with every page. A curated dark-theme digital ebook store for Self-help, Business, and Finance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
